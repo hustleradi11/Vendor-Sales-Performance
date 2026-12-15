@@ -11,7 +11,7 @@ It was built by joining the raw `purchases`, `sales`, `purchase_prices` and `ven
 ## Key facts from the data
 
 - **126 vendors** generate about **$451.6M in sales** on **$321.9M of purchases**, a gross profit of about **$129.7M**.
-- The **top 10 vendors account for about 65% of purchase dollars**. Diageo North America is the largest (about $51.0M purchased, $68.7M sold).
+- The **top 10 vendors account for about 66% of purchase dollars** (65.7% after filtering to profitable rows). Diageo North America is the largest, at 16.3% of purchases.
 - **About 59% of vendor–brand rows have stock turnover below 1**, meaning they sold less than they bought.
 - **2,127 vendor–brand rows have a negative gross profit**, and 178 had no sales at all.
 
@@ -21,7 +21,7 @@ It was built by joining the raw `purchases`, `sales`, `purchase_prices` and `ven
 2. Does bulk buying reduce unit price, and what is the best purchase volume?
 3. Which vendors have low inventory turnover (excess stock)?
 4. How much capital is locked in unsold inventory per vendor?
-5. What are the 95% confidence intervals for profit margins of top vs. low-performing vendors, and is the difference significant (t-test)?
+5. How do profit margins compare between the top 25% and bottom 25% of vendor–brand rows by sales, with 95% confidence intervals and a Welch t-test? Result: low-sales rows earn higher margins (about 41.6% vs. 31.2%), a significant difference.
 
 ## Files
 
